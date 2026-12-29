@@ -20,3 +20,6 @@ BOARD_VENDOR_SEPOLICY_DIRS += device/samsung/gtanotexllte/sepolicy/vendor
 
 # Vendor blobs (stock SM-P585 QCA9377 2.4/5 GHz Wi-Fi & Bluetooth firmware)
 -include vendor/samsung/gtanotexllte/BoardConfigVendor.mk
+
+# VINTF: declare shannond AIDL IMS HAL in the device framework compatibility matrix
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += device/samsung/gtanotexllte/configs/vintf/framework_compatibility_matrix.xml

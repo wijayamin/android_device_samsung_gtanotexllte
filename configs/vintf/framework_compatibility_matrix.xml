@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<compatibility-matrix version="2.0" type="framework">
+    <hal format="aidl" optional="true">
+        <name>vendor.shannond.ims</name>
+        <version>1</version>
+        <interface>
+            <name>IShannonIms</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+</compatibility-matrix>
