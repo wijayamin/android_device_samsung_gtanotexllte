@@ -1,0 +1,23 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+soong_namespace {
+}
+
+// The kernel requests the Shannon 315 modem files under these names;
+// gtaxllte-modem-setup.sh extracts them from RADIO and EFS on first boot.
+install_symlink {
+    name: "gtanotexllte_modem_link",
+    vendor: true,
+    installed_location: "firmware/samsung/gtanotexllte/modem.bin",
+    symlink_target: "/data/vendor/modem/firmware/modem.bin",
+}
+
+install_symlink {
+    name: "gtanotexllte_modem_nv_link",
+    vendor: true,
+    installed_location: "firmware/samsung/gtanotexllte/modem-nv.bin",
+    symlink_target: "/data/vendor/modem/nv/nv_data.bin",
+}

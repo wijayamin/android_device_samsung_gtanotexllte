@@ -1,0 +1,2 @@
+# SM-P585Y modem firmware symlinks
+/vendor/firmware/samsung/gtanotexllte(/.*)?    u:object_r:vendor_firmware_file:s0
