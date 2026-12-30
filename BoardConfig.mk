@@ -23,3 +23,11 @@ BOARD_VENDOR_SEPOLICY_DIRS += device/samsung/gtanotexllte/sepolicy/vendor
 
 # VINTF: declare shannond AIDL IMS HAL in the device framework compatibility matrix
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += device/samsung/gtanotexllte/configs/vintf/framework_compatibility_matrix.xml
+
+# Wi-Fi: provide nl80211 driver_cmd (COUNTRY -> NL80211_CMD_REQ_SET_REG) so
+# ISupplicantStaIface.setCountryCode succeeds and 5 GHz SoftAP is unlocked.
+BOARD_WPA_SUPPLICANT_PRIVATE_LIB := lib_driver_cmd_gtanotexl
+
+# Default fallback Wi-Fi regulatory country code when no SIM card or nearby AP
+# country IE is available (automatically overridden by telephony/802.11d).
+BOARD_KERNEL_CMDLINE += androidboot.wificountrycode=US

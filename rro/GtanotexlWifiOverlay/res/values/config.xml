@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: 2026 The LineageOS Project
+    SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Update Wi-Fi regulatory country code from nearby 802.11d beacons when no SIM is present -->
+    <bool name="config_wifiUpdateCountryCodeFromScanResultGeneric">true</bool>
+    <!-- QCA9377 supports 802.11ac VHT on 5 GHz SoftAP -->
+    <bool name="config_wifi_softap_ieee80211ac_supported">true</bool>
+</resources>

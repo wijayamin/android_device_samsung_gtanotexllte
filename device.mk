@@ -8,7 +8,6 @@ NOTE_PATH := device/samsung/gtanotexllte
 # Inherit SM-T585 LTE + KEPLER GNSS + SM-T580 mainline base
 $(call inherit-product, device/samsung/gtaxllte/device.mk)
 
-PRODUCT_SOONG_NAMESPACES += $(NOTE_PATH)
 
 # Audio: TinyHAL opens /vendor/etc/audio.<ro.product.vendor.device>.xml
 PRODUCT_COPY_FILES += \
@@ -43,3 +42,7 @@ PRODUCT_SYSTEM_PROPERTIES += \
 
 # Stock SM-P585 QCA9377 2.4/5 GHz Wi-Fi (including Wi-Fi Direct) & Bluetooth firmware
 $(call inherit-product-if-exists, vendor/samsung/gtanotexllte/gtanotexllte-vendor.mk)
+
+# Wi-Fi overlay: learn country code from 802.11d scan results when no SIM is present
+PRODUCT_PACKAGES += \
+    GtanotexlWifiOverlay
