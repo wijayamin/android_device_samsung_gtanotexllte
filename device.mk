@@ -18,7 +18,7 @@ PRODUCT_PACKAGES += \
     gtanotexllte_modem_link \
     gtanotexllte_modem_nv_link
 
-# USB OTG host & Android Open Accessory (headunit / USB dongle connectivity)
+# USB OTG host & Android Open Accessory (external peripherals & USB dongles)
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.usb.host.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.usb.host.xml \
     frameworks/native/data/etc/android.hardware.usb.accessory.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.usb.accessory.xml
